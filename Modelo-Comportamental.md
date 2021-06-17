@@ -1,5 +1,6 @@
 # Chain of Resposability
 
+<img src="https://github.com/ricardohitalo/PCD-Project/blob/main/assets/chainOfResponsability.png">
 
 ```java
 public class Jogo{
