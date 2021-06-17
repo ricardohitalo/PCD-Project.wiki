@@ -9,15 +9,6 @@ public class Jogo{
     
     Scanner ler = new Scanner(System.in);
     
-    //TESTE
-    public void verificarQst(){
-        for(int i = 0; i < blocos.size(); i++){
-            for(int j = 0; j < blocos.get(i).questoes.size(); j++){
-                System.out.println((j + 1) + "° questão do Bloco " + (i + 1) + ": " + blocos.get(i).questoes.get(j).getQst()+"\n");
-            }    
-        }
-    }
-    
     public void play(){
         int nivel = 0;
         boolean verif;
@@ -74,17 +65,5 @@ public class Jogo{
         this.blocos = (List<Bloco>) new ArrayList();
     }
 
-    public Player getPlayer() {
-        return player;
-    }
-
-    public void setPlayer(Player player) {
-        this.player = player;
-    }
-    
-    
-    public void addBloco(Bloco bloco){
-        this.blocos.add(bloco);
-    }    
 }
 ```
