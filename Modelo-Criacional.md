@@ -85,12 +85,7 @@ public class main {
         //CHAIN OF RESPONSIBILITY
         bloco1.proximoNivel(bloco2);
         bloco2.proximoNivel(bloco3);
-        
-       
-        //BLOCOS ADICIONADOS AO JOGO
-        jogo.addBloco(bloco1);
-        jogo.addBloco(bloco2);
-        jogo.addBloco(bloco3);
+
         
         //Start GAME
         jogo.play(bloco1);
