@@ -1,1 +1,0 @@
-<img src="https://github.com/ricardohitalo/PCD-Project/blob/main/assets/prototype.png">
