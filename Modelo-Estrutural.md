@@ -1,6 +1,6 @@
 # Composite
 
-<img src=https://github.com/ricardohitalo/PCD-Project/blob/main/assets/composite.png">
+<img src="https://github.com/ricardohitalo/PCD-Project/blob/main/assets/composite.png">
 
 ```java
 public abstract class Bloco {
