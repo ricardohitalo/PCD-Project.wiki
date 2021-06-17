@@ -13,6 +13,7 @@ public class Questao implements Cloneable{
     }
     
 }
+
 public class main {
     public static void main(String[] args) throws CloneNotSupportedException {
         Jogo jogo = new Jogo();
