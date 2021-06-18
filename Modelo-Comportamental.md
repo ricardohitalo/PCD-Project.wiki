@@ -35,7 +35,7 @@ public void play(Bloco bloco){
         System.out.println("\nFIM DO JOGO! O jogador " + player.getNome() + " teve um total de " + player.getAcertos() + " acertos e " + player.getErros() + " erros! \n");
     }
 ```
-A verificação do resultado do jogador é feita pela função playQsts.
+A verificação do resultado do jogador é feita pela função playQsts. É retornado um valor pra função "play", caso positivo o jogador passa de bloco, se não, o jogador é reprovado.
 
 ```java
 public boolean playQsts(Bloco bloco, String blocoNome){
