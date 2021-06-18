@@ -1,6 +1,33 @@
 # Chain of Resposability
 
+### Diagrama de Classe
 <img src="https://github.com/ricardohitalo/PCD-Project/blob/main/assets/chainOfResponsability.png">
+
+O padrão chain of responsability aplicado ao projeto, tem como função passar para a próximo bloco de questões caso o jogador seja aprovado na etapa anterior.
+
+```java
+switch(nivel){
+            case 0:
+                if(verif = playQsts(nivel))
+                    nivel++;
+                else
+                    break;
+                
+            case 1:
+                if(verif = playQsts(nivel))
+                    nivel++;
+                else
+                    break;
+            
+            case 2:
+                if(verif = playQsts(nivel))
+
+                    //System.out.println("\nAnálise de Desempenho: Acertos: " + (player.getAcertos() / 6) * 100 + "%  | Erros: " + (player.getErros() / 6) * 100 + "%\n");
+                break;              
+                
+        }
+```
+
 
 ```java
 public class Jogo{
@@ -30,7 +57,7 @@ public class Jogo{
             
             case 2:
                 if(verif = playQsts(nivel))
-                    //6 é o total de qsts
+
                     //System.out.println("\nAnálise de Desempenho: Acertos: " + (player.getAcertos() / 6) * 100 + "%  | Erros: " + (player.getErros() / 6) * 100 + "%\n");
                 break;              
                 
