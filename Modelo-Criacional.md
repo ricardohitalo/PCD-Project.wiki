@@ -2,7 +2,7 @@
 ### Diagrama de Classe
 <img src="https://github.com/ricardohitalo/PCD-Project/blob/main/assets/prototype.png">
 A clonagem do objeto é feito por meio da implementação do Cloneable, que permite clonar uma instância de um objeto que tem essa função implementada.
-```java
+``` java
 public class Questao implements Cloneable{
     
     @Override
@@ -14,7 +14,7 @@ public class Questao implements Cloneable{
 ```
 No código abaixo, é feito a clonagem de 3 objetos do tipo Questâo.
 
-```java
+``` java
 public static void main(String[] args) throws CloneNotSupportedException {
 
         
